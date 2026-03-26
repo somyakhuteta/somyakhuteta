@@ -32,6 +32,7 @@ Web & Tools (growing stack)
 
 ---
 Projects
+
 Check out my pinned repositories — they represent how I think and how I build.
 More coming. Always.
 
